@@ -180,5 +180,4 @@
 ## Ссылки
 
 - Сайт со всеми нашими программами: https://drugoj00.github.io/
-- Telegram: https://t.me/PhoneInWindowSound
 - Поддержать разработку: https://drugoj00.github.io/#donate
